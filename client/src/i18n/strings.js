@@ -1,0 +1,245 @@
+// UI strings in Simple English, Roman Urdu and Urdu.
+export const LANGS = [
+  { id: 'en', label: 'English', short: 'EN' },
+  { id: 'roman', label: 'Roman Urdu', short: 'RU' },
+  { id: 'ur', label: 'اردو', short: 'اردو' },
+];
+
+const S = {
+  // Brand & navigation
+  'brand.name': ['Qanoon Asaan', 'Qanoon Asaan', 'قانون آسان'],
+  'brand.tagline': ['Qanoon Samjho, Apne Huqooq Jano.', 'Qanoon Samjho, Apne Huqooq Jano.', 'قانون سمجھو، اپنے حقوق جانو۔'],
+  'brand.core': ['Understand Your Rights. Know Your Laws.', 'Apne huqooq samjhein. Apne qawaneen jaanein.', 'اپنے حقوق سمجھیں۔ اپنے قوانین جانیں۔'],
+  'nav.home': ['Home', 'Home', 'ہوم'],
+  'nav.rights': ['Know Your Rights', 'Apne Huqooq', 'اپنے حقوق'],
+  'nav.laws': ['Laws', 'Qawaneen', 'قوانین'],
+  'nav.police': ['Police Guide', 'Police Guide', 'پولیس گائیڈ'],
+  'nav.crimes': ['Crime & Punishment', 'Jurm aur Saza', 'جرم اور سزا'],
+  'nav.checker': ['Is It Legal?', 'Kya Ye Jaiz Hai?', 'کیا یہ جائز ہے؟'],
+  'nav.quiz': ['Quiz', 'Quiz', 'کوئز'],
+  'nav.about': ['About & Sources', 'Hamare Baare Mein', 'ہمارے بارے میں'],
+  'nav.menu': ['Menu', 'Menu', 'مینو'],
+  'nav.close': ['Close', 'Band karein', 'بند کریں'],
+  'nav.skip': ['Skip to content', 'Content par jayen', 'مواد پر جائیں'],
+
+  // Preferences
+  'pref.language': ['Language', 'Zaban', 'زبان'],
+  'pref.province': ['Province', 'Soobah', 'صوبہ'],
+  'pref.allPakistan': ['All Pakistan', 'Poora Pakistan', 'پورا پاکستان'],
+  'pref.dark': ['Dark mode', 'Dark mode', 'ڈارک موڈ'],
+  'pref.light': ['Light mode', 'Light mode', 'لائٹ موڈ'],
+
+  // Search
+  'search.placeholder': [
+    'Type your question... e.g. Can police check my car?',
+    'Apna sawal likhein... e.g. Kya police meri gaari check kar sakti hai?',
+    'اپنا سوال لکھیں... مثلاً کیا پولیس میری گاڑی چیک کر سکتی ہے؟',
+  ],
+  'search.button': ['Search', 'Search', 'تلاش'],
+  'search.label': ['Search the legal guides', 'Qanooni guides mein talash karein', 'قانونی گائیڈز میں تلاش کریں'],
+  'search.title': ['Search', 'Talash', 'تلاش'],
+  'search.resultsFor': ['Results for', 'Natije', 'نتائج'],
+  'search.none': ['No guides matched your search.', 'Aapki talash se koi guide nahi mili.', 'آپ کی تلاش سے کوئی گائیڈ نہیں ملی۔'],
+  'search.tryChecker': ['Describe your situation in the checker instead', 'Checker mein apni soorat-e-haal likh kar dekhein', 'چیکر میں اپنی صورتحال لکھ کر دیکھیں'],
+  'search.empty': ['Type a question above to search.', 'Talash ke liye upar sawal likhein.', 'تلاش کے لیے اوپر سوال لکھیں۔'],
+
+  // Home
+  'home.heroTitle': ['Pakistani law, in words everyone understands', 'Pakistani qanoon, aam zaban mein', 'پاکستانی قانون، آسان زبان میں'],
+  'home.heroText': [
+    'Learn your basic rights, check if something is legal, and find the official source — in under a minute.',
+    'Apne bunyadi huqooq jaanein, check karein ke koi kaam jaiz hai ya nahi, aur official source dekhein — ek minute se kam mein.',
+    'اپنے بنیادی حقوق جانیں، چیک کریں کہ کوئی کام جائز ہے یا نہیں، اور سرکاری ماخذ دیکھیں — ایک منٹ سے کم میں۔',
+  ],
+  'home.a1': ['Know Your Rights', 'Apne Huqooq Jaanein', 'اپنے حقوق جانیں'],
+  'home.a1d': ['Police, privacy, women, children and more — in simple cards.', 'Police, privacy, khawateen, bache aur bohat kuch — aasan cards mein.', 'پولیس، پرائیویسی، خواتین، بچے اور بہت کچھ — آسان کارڈز میں۔'],
+  'home.a2': ['Understand the Law', 'Qanoon Samjhein', 'قانون سمجھیں'],
+  'home.a2d': ['What the law says, why it exists and what is allowed.', 'Qanoon kya kehta hai, kyun hai aur kya jaiz hai.', 'قانون کیا کہتا ہے، کیوں ہے اور کیا جائز ہے۔'],
+  'home.a3': ['Check Your Situation', 'Apni Soorat-e-haal Check Karein', 'اپنی صورتحال چیک کریں'],
+  'home.a3d': ['Describe what happened. See which laws may apply.', 'Batayen kya hua. Dekhein kaun se qawaneen laagu ho sakte hain.', 'بتائیں کیا ہوا۔ دیکھیں کون سے قوانین لاگو ہو سکتے ہیں۔'],
+  'home.popular': ['Popular questions', 'Mashhoor sawalat', 'مقبول سوالات'],
+  'home.categories': ['Explore law categories', 'Qawaneen ki categories', 'قوانین کی اقسام'],
+  'home.scenarios': ['What would you do?', 'Aap kya karte?', 'آپ کیا کرتے؟'],
+  'home.scenariosText': ['Real situations. Pick an answer to learn the right step.', 'Asal halaat. Sahih qadam seekhne ke liye jawab chunein.', 'اصل حالات۔ درست قدم سیکھنے کے لیے جواب چنیں۔'],
+  'home.recent': ['Recently updated guides', 'Haal hi mein update shuda guides', 'حال ہی میں اپ ڈیٹ شدہ گائیڈز'],
+  'home.emergency': ['Emergency help', 'Emergency madad', 'ہنگامی مدد'],
+  'home.resources': ['Official resources', 'Official zaraye', 'سرکاری ذرائع'],
+  'home.viewAll': ['View all', 'Sab dekhein', 'سب دیکھیں'],
+  'home.guides': ['{n} guides', '{n} guides', '{n} گائیڈز'],
+  'home.trust1': ['Official sources on every guide', 'Har guide par official source', 'ہر گائیڈ پر سرکاری ماخذ'],
+  'home.trust2': ['Federal and provincial laws labelled', 'Wafaqi aur soobai qawaneen ki wazahat', 'وفاقی اور صوبائی قوانین کی وضاحت'],
+  'home.trust3': ['Free and simple', 'Muft aur aasan', 'مفت اور آسان'],
+
+  // Common
+  'common.loading': ['Loading…', 'Load ho raha hai…', 'لوڈ ہو رہا ہے…'],
+  'common.error': ['Something went wrong.', 'Kuch ghalat ho gaya.', 'کچھ غلط ہو گیا۔'],
+  'common.network': ['Could not reach the server. Check your internet and try again.', 'Server se rabta nahi ho saka. Internet check kar ke dobara koshish karein.', 'سرور سے رابطہ نہیں ہو سکا۔ انٹرنیٹ چیک کر کے دوبارہ کوشش کریں۔'],
+  'common.retry': ['Try again', 'Dobara koshish', 'دوبارہ کوشش'],
+  'common.back': ['Back', 'Wapas', 'واپس'],
+  'common.readMore': ['Read guide', 'Guide parhein', 'گائیڈ پڑھیں'],
+  'common.empty': ['Nothing here yet.', 'Abhi yahan kuch nahi.', 'ابھی یہاں کچھ نہیں۔'],
+  'common.federal': ['Federal — all Pakistan', 'Wafaqi — poora Pakistan', 'وفاقی — پورا پاکستان'],
+  'common.provincial': ['Provincial', 'Soobai', 'صوبائی'],
+  'common.mixed': ['Federal + provincial rules', 'Wafaqi + soobai qawaid', 'وفاقی + صوبائی اصول'],
+  'common.appliesIn': ['Applies in', 'Laagu', 'لاگو'],
+  'common.verified': ['Verified', 'Tasdeeq shuda', 'تصدیق شدہ'],
+  'common.needsVerification': ['Awaiting legal review', 'Qanooni review baqi', 'قانونی جائزہ باقی'],
+  'common.lastVerified': ['Last verified', 'Aakhri tasdeeq', 'آخری تصدیق'],
+  'common.updated': ['Updated', 'Update', 'اپ ڈیٹ'],
+  'common.notVerifiedNote': [
+    'Prepared from the official sources listed below, but not yet checked by a legal reviewer. Always confirm with the official text.',
+    'Neeche diye official sources se tayyar kiya gaya, lekin abhi qanooni reviewer ne check nahi kiya. Hamesha official text se tasdeeq karein.',
+    'نیچے دیے گئے سرکاری ماخذ سے تیار کیا گیا، لیکن ابھی قانونی جائزہ کار نے چیک نہیں کیا۔ ہمیشہ سرکاری متن سے تصدیق کریں۔',
+  ],
+  'common.translationPending': ['Shown in English — translation coming soon.', 'English mein — tarjuma jald.', 'انگریزی میں — ترجمہ جلد۔'],
+  'common.related': ['Related guides', 'Mutalliqa guides', 'متعلقہ گائیڈز'],
+  'common.notInProvince': [
+    'This law is provincial and does not apply in your selected province.',
+    'Ye soobai qanoon hai aur aapke chune gaye soobe mein laagu nahi.',
+    'یہ صوبائی قانون ہے اور آپ کے منتخب صوبے میں لاگو نہیں۔',
+  ],
+  'common.selectProvinceHint': ['Choose your province at the top to see rules for where you live.', 'Apne ilaqe ke qawaid dekhne ke liye upar soobah chunein.', 'اپنے علاقے کے اصول دیکھنے کے لیے اوپر صوبہ چنیں۔'],
+
+  // Topic page
+  'topic.meaning': ['What does this mean?', 'Iska matlab kya hai?', 'اس کا مطلب کیا ہے؟'],
+  'topic.why': ['Why does this law exist?', 'Ye qanoon kyun hai?', 'یہ قانون کیوں ہے؟'],
+  'topic.example': ['Real-life example', 'Asal zindagi ki misaal', 'اصل زندگی کی مثال'],
+  'topic.allowed': ['What is allowed', 'Kya jaiz hai', 'کیا جائز ہے'],
+  'topic.notAllowed': ['What is not allowed', 'Kya na-jaiz hai', 'کیا ناجائز ہے'],
+  'topic.offenceBehaviour': ['Behaviour that may break this law', 'Aisa rawaiya jo qanoon todta hai', 'ایسا رویہ جو قانون توڑ سکتا ہے'],
+  'topic.consequences': ['Possible legal consequences', 'Mumkina qanooni nataij', 'ممکنہ قانونی نتائج'],
+  'topic.punishment': ['Possible punishment', 'Mumkina saza', 'ممکنہ سزا'],
+  'topic.exceptions': ['Important exceptions & conditions', 'Aham istisna aur shuroot', 'اہم استثنا اور شرائط'],
+  'topic.canDo': ['What you can do', 'Aap kya kar sakte hain', 'آپ کیا کر سکتے ہیں'],
+  'topic.avoid': ['What you should avoid', 'Kis cheez se bachein', 'کس چیز سے بچیں'],
+  'topic.steps': ['Step by step', 'Qadam ba qadam', 'قدم بہ قدم'],
+  'topic.sources': ['Law & official sources', 'Qanoon aur official sources', 'قانون اور سرکاری ماخذ'],
+  'topic.section': ['Section', 'Dafa', 'دفعہ'],
+  'topic.openSource': ['Open official source', 'Official source kholein', 'سرکاری ماخذ کھولیں'],
+  'topic.sourceHint': ['Search this Act by name on the official portal.', 'Official portal par is Act ko naam se talash karein.', 'سرکاری پورٹل پر اس ایکٹ کو نام سے تلاش کریں۔'],
+  'topic.forProvince': ['In your province', 'Aapke soobe mein', 'آپ کے صوبے میں'],
+  'topic.byProvince': ['How it differs by province', 'Soobon mein farq', 'صوبوں میں فرق'],
+  'topic.penaltyWarning': [
+    'These are the maximum limits in the law — not automatic sentences. A court decides the actual outcome based on the facts.',
+    'Ye qanoon mein zyada se zyada had hai — khud-ba-khud saza nahi. Asal faisla adalat haqaiq dekh kar karti hai.',
+    'یہ قانون میں زیادہ سے زیادہ حد ہے — خودبخود سزا نہیں۔ اصل فیصلہ عدالت حقائق دیکھ کر کرتی ہے۔',
+  ],
+  'topic.notFound': ['This guide was not found.', 'Ye guide nahi mili.', 'یہ گائیڈ نہیں ملی۔'],
+
+  // Listing pages
+  'rights.title': ['Know Your Rights', 'Apne Huqooq Jaanein', 'اپنے حقوق جانیں'],
+  'rights.intro': ['Your basic rights explained simply — with examples, what you can do, and what to avoid.', 'Aapke bunyadi huqooq aasan alfaaz mein — misaalon, aap kya kar sakte hain aur kis se bachna hai ke sath.', 'آپ کے بنیادی حقوق آسان الفاظ میں — مثالوں، آپ کیا کر سکتے ہیں اور کس سے بچنا ہے کے ساتھ۔'],
+  'laws.title': ['Understand Pakistani Laws', 'Pakistani Qawaneen Samjhein', 'پاکستانی قوانین سمجھیں'],
+  'laws.intro': ['Choose a category. Each guide explains what the law means, why it exists, and the exact Act and section.', 'Category chunein. Har guide batati hai ke qanoon ka matlab kya hai, kyun hai, aur asal Act aur dafa.', 'قسم چنیں۔ ہر گائیڈ بتاتی ہے کہ قانون کا مطلب کیا ہے، کیوں ہے، اور اصل ایکٹ اور دفعہ۔'],
+  'laws.allCategories': ['All categories', 'Tamam categories', 'تمام اقسام'],
+  'crimes.title': ['Crime & Punishment Guide', 'Jurm aur Saza Guide', 'جرم اور سزا گائیڈ'],
+  'crimes.intro': ['What counts as an offence, which law applies, and what punishment is possible.', 'Kya jurm hai, kaun sa qanoon laagu hai, aur kya saza mumkin hai.', 'کیا جرم ہے، کون سا قانون لاگو ہے، اور کیا سزا ممکن ہے۔'],
+
+  // Police guide
+  'police.title': ['Police & Public Rights Guide', 'Police aur Awami Huqooq Guide', 'پولیس اور عوامی حقوق گائیڈ'],
+  'police.intro': ['Know the difference between a routine check, a search and an arrest — and what to do in each.', 'Aam checking, talashi aur giraftari ka farq jaanein — aur har soorat mein kya karna hai.', 'عام چیکنگ، تلاشی اور گرفتاری کا فرق جانیں — اور ہر صورت میں کیا کرنا ہے۔'],
+  'police.compare': ['Checking, searching or arrest?', 'Checking, talashi ya giraftari?', 'چیکنگ، تلاشی یا گرفتاری؟'],
+  'police.check': ['Routine checking', 'Aam checking', 'عام چیکنگ'],
+  'police.checkD': ['Police look at your licence and papers. You are free to go after.', 'Police licence aur kaghzat dekhti hai. Phir aap ja sakte hain.', 'پولیس لائسنس اور کاغذات دیکھتی ہے۔ پھر آپ جا سکتے ہیں۔'],
+  'police.search': ['Search', 'Talashi', 'تلاشی'],
+  'police.searchD': ['Police go through your body, bag, car or home. Needs a legal basis and proper procedure.', 'Police jism, bag, gaari ya ghar dekhti hai. Qanooni wajah aur sahih tareeqa zaroori.', 'پولیس جسم، بیگ، گاڑی یا گھر دیکھتی ہے۔ قانونی وجہ اور درست طریقہ ضروری۔'],
+  'police.arrest': ['Arrest', 'Giraftari', 'گرفتاری'],
+  'police.arrestD': ['You are taken into custody. You must be told why and produced before a magistrate within 24 hours.', 'Aapko hirasat mein liya jata hai. Wajah batana aur 24 ghante mein magistrate ke saamne pesh karna zaroori.', 'آپ کو حراست میں لیا جاتا ہے۔ وجہ بتانا اور 24 گھنٹے میں مجسٹریٹ کے سامنے پیش کرنا ضروری۔'],
+  'police.flowQ': ['Police stopped you on the road. What now?', 'Police ne aapko road par roka. Ab kya karein?', 'پولیس نے آپ کو سڑک پر روکا۔ اب کیا کریں؟'],
+  'police.decision': ['Quick check: what is happening to you?', 'Fori check: aapke sath kya ho raha hai?', 'فوری چیک: آپ کے ساتھ کیا ہو رہا ہے؟'],
+  'police.dq1': ['Are police only asking for documents?', 'Kya police sirf kaghzat maang rahi hai?', 'کیا پولیس صرف کاغذات مانگ رہی ہے؟'],
+  'police.dq2': ['Are they searching you, your vehicle or home?', 'Kya wo aapki, gaari ya ghar ki talashi le rahe hain?', 'کیا وہ آپ کی، گاڑی یا گھر کی تلاشی لے رہے ہیں؟'],
+  'police.dq3': ['Are they taking you to the police station?', 'Kya wo aapko thane le ja rahe hain?', 'کیا وہ آپ کو تھانے لے جا رہے ہیں؟'],
+  'police.yes': ['Yes', 'Haan', 'ہاں'],
+  'police.no': ['No', 'Nahi', 'نہیں'],
+  'police.guides': ['Detailed police guides', 'Police ki tafseeli guides', 'پولیس کی تفصیلی گائیڈز'],
+  'police.complaint': ['How to complain about police', 'Police ki shikayat kaise karein', 'پولیس کی شکایت کیسے کریں'],
+  'police.c1': ['Note the officer\'s name, badge, place and time.', 'Officer ka naam, badge, jagah aur waqt note karein.', 'افسر کا نام، بیج، جگہ اور وقت نوٹ کریں۔'],
+  'police.c2': ['Complain to the senior officer (SP/DPO) of the district or the provincial police complaint service.', 'District ke senior officer (SP/DPO) ya soobai police complaint service ko shikayat karein.', 'ضلع کے سینئر افسر (ایس پی/ڈی پی او) یا صوبائی پولیس شکایت سروس کو شکایت کریں۔'],
+  'police.c3': ['Use the Pakistan Citizen Portal app.', 'Pakistan Citizen Portal app istemal karein.', 'پاکستان سٹیزن پورٹل ایپ استعمال کریں۔'],
+  'police.c4': ['If police refuse to act or misuse power, approach the Justice of Peace at the Sessions Court (CrPC 22-A).', 'Agar police karwai na kare ya ikhtiyar ka ghalat istemal kare, to Sessions Court mein Justice of Peace se rabta karein (CrPC 22-A).', 'اگر پولیس کارروائی نہ کرے یا اختیار کا غلط استعمال کرے، تو سیشن کورٹ میں جسٹس آف پیس سے رابطہ کریں (دفعہ 22-اے)۔'],
+
+  // Checker
+  'checker.title': ['Is It Legal? — Situation Checker', 'Kya Ye Jaiz Hai? — Situation Checker', 'کیا یہ جائز ہے؟ — صورتحال چیکر'],
+  'checker.intro': [
+    'Describe what happened in your own words. We match it with our reviewed legal guides and show which laws may be relevant.',
+    'Apne alfaaz mein batayen kya hua. Hum isay apni qanooni guides se mila kar dikhate hain ke kaun se qawaneen mutalliqa ho sakte hain.',
+    'اپنے الفاظ میں بتائیں کیا ہوا۔ ہم اسے اپنی قانونی گائیڈز سے ملا کر دکھاتے ہیں کہ کون سے قوانین متعلقہ ہو سکتے ہیں۔',
+  ],
+  'checker.label': ['Describe your situation', 'Apni soorat-e-haal likhein', 'اپنی صورتحال لکھیں'],
+  'checker.placeholder': [
+    'e.g. I uploaded someone\'s picture online without permission. Is it illegal?',
+    'e.g. Maine kisi ki tasveer bina ijazat online upload ki. Kya ye jurm hai?',
+    'مثلاً میں نے کسی کی تصویر بغیر اجازت آن لائن اپ لوڈ کی۔ کیا یہ جرم ہے؟',
+  ],
+  'checker.button': ['Check my situation', 'Check karein', 'چیک کریں'],
+  'checker.checking': ['Checking…', 'Check ho raha hai…', 'چیک ہو رہا ہے…'],
+  'checker.examples': ['Try an example', 'Misaal azmaayen', 'مثال آزمائیں'],
+  'checker.minLength': ['Please write at least a short sentence (8+ characters).', 'Kam az kam ek chhota jumla likhein (8+ huroof).', 'کم از کم ایک چھوٹا جملہ لکھیں (8+ حروف)۔'],
+  'checker.results': ['This situation may relate to:', 'Ye soorat-e-haal in se mutalliq ho sakti hai:', 'یہ صورتحال ان سے متعلق ہو سکتی ہے:'],
+  'checker.facts': ['More facts are needed to be sure', 'Yaqeeni hone ke liye mazeed haqaiq chahiye', 'یقینی ہونے کے لیے مزید حقائق چاہئیں'],
+  'checker.noMatch': ['We don\'t have reliable information for this yet', 'Iske liye hamare paas abhi qabil-e-bharosa maloomat nahi', 'اس کے لیے ہمارے پاس ابھی قابلِ بھروسہ معلومات نہیں'],
+  'checker.noMatchText': [
+    'We only answer from reviewed legal guides, and none of them matched your description. We will not guess. Try different words, browse the topics, or consult a qualified lawyer.',
+    'Hum sirf review shuda guides se jawab dete hain, aur koi guide aapki baat se match nahi hui. Hum andaza nahi lagayenge. Doosre alfaaz azmaayen, topics dekhein, ya kisi wakeel se mashwara karein.',
+    'ہم صرف جائزہ شدہ گائیڈز سے جواب دیتے ہیں، اور کوئی گائیڈ آپ کی بات سے میل نہیں کھائی۔ ہم اندازہ نہیں لگائیں گے۔ دوسرے الفاظ آزمائیں، موضوعات دیکھیں، یا کسی وکیل سے مشورہ کریں۔',
+  ],
+  'checker.suggestions': ['These guides might be related', 'Ye guides shayad mutalliqa hon', 'یہ گائیڈز شاید متعلقہ ہوں'],
+  'checker.tipsTitle': ['Tips:', 'Mashwara:', 'مشورہ:'],
+  'checker.tips': [
+    'Write who did what, in 1–2 simple sentences. Use common words like police, FIR, arrest, picture, shop, husband, property, job or cheque.',
+    'Kis ne kya kiya, 1–2 aasan jumlon mein likhein. Aam alfaaz istemal karein jaise police, FIR, giraftari, tasveer, dukaan, shohar, jaidad, naukri ya cheque.',
+    'کس نے کیا کیا، 1–2 آسان جملوں میں لکھیں۔ عام الفاظ استعمال کریں جیسے پولیس، ایف آئی آر، گرفتاری، تصویر، دکان، شوہر، جائیداد، نوکری یا چیک۔',
+  ],
+  'checker.emergency': ['If you or someone else is in danger right now, call 15 (Police) or 1122 (Rescue).', 'Agar aap ya koi aur abhi khatre mein hai to 15 (Police) ya 1122 (Rescue) par call karein.', 'اگر آپ یا کوئی اور ابھی خطرے میں ہے تو 15 (پولیس) یا 1122 (ریسکیو) پر کال کریں۔'],
+  'checker.disclaimer': [
+    'This is general legal information, not a decision about your case. It does not say anyone is guilty and cannot predict a court\'s outcome.',
+    'Ye aam qanooni maloomat hai, aapke case ka faisla nahi. Ye kisi ko mujrim nahi kehti aur adalat ke faisle ki peshgoi nahi kar sakti.',
+    'یہ عام قانونی معلومات ہے، آپ کے کیس کا فیصلہ نہیں۔ یہ کسی کو مجرم نہیں کہتی اور عدالت کے فیصلے کی پیشگوئی نہیں کر سکتی۔',
+  ],
+  'checker.whatLaw': ['What the law says', 'Qanoon kya kehta hai', 'قانون کیا کہتا ہے'],
+  'checker.notInProvince': ['Provincial law — may not apply in your province.', 'Soobai qanoon — shayad aapke soobe mein laagu na ho.', 'صوبائی قانون — شاید آپ کے صوبے میں لاگو نہ ہو۔'],
+  'checker.howItWorks': ['How this works', 'Ye kaise kaam karta hai', 'یہ کیسے کام کرتا ہے'],
+  'checker.howText': [
+    'No AI guessing: your words are matched against keywords in our legal guides. Every answer comes from a guide with its Act, section and official source.',
+    'AI andaza nahi: aapke alfaaz hamari guides ke keywords se milaye jate hain. Har jawab Act, dafa aur official source wali guide se aata hai.',
+    'اے آئی اندازہ نہیں: آپ کے الفاظ ہماری گائیڈز کے کلیدی الفاظ سے ملائے جاتے ہیں۔ ہر جواب ایکٹ، دفعہ اور سرکاری ماخذ والی گائیڈ سے آتا ہے۔',
+  ],
+
+  // Quiz
+  'quiz.title': ['Legal Knowledge Quiz', 'Qanooni Maloomat Quiz', 'قانونی معلومات کوئز'],
+  'quiz.intro': ['Short quizzes to test what you know. Every answer comes with a simple explanation.', 'Chhote quizzes apni maloomat check karne ke liye. Har jawab ke sath aasan wazahat.', 'اپنی معلومات جانچنے کے لیے مختصر کوئز۔ ہر جواب کے ساتھ آسان وضاحت۔'],
+  'quiz.start': ['Start', 'Shuru karein', 'شروع کریں'],
+  'quiz.next': ['Next', 'Agla', 'اگلا'],
+  'quiz.finish': ['See result', 'Natija dekhein', 'نتیجہ دیکھیں'],
+  'quiz.correct': ['Correct!', 'Sahih!', 'درست!'],
+  'quiz.wrong': ['Not quite.', 'Sahih nahi.', 'درست نہیں۔'],
+  'quiz.of': ['Question {a} of {b}', 'Sawal {a} / {b}', 'سوال {a} از {b}'],
+  'quiz.score': ['You got {a} out of {b} right', 'Aapke {b} mein se {a} sahih', 'آپ کے {b} میں سے {a} درست'],
+  'quiz.again': ['Try again', 'Dobara', 'دوبارہ'],
+  'quiz.other': ['Choose another quiz', 'Doosra quiz chunein', 'دوسرا کوئز چنیں'],
+  'quiz.questions': ['{n} questions', '{n} sawalat', '{n} سوالات'],
+  'quiz.learn': ['Learn more', 'Mazeed jaanein', 'مزید جانیں'],
+
+  // About & disclaimer
+  'about.title': ['About Qanoon Asaan', 'Qanoon Asaan ke baare mein', 'قانون آسان کے بارے میں'],
+  'disclaimer.title': ['Important', 'Zaroori', 'ضروری'],
+  'disclaimer.short': [
+    'General educational information only — not legal advice. For your own case, talk to a qualified lawyer.',
+    'Sirf aam taleemi maloomat — qanooni mashwara nahi. Apne case ke liye kisi qabil wakeel se baat karein.',
+    'صرف عام تعلیمی معلومات — قانونی مشورہ نہیں۔ اپنے کیس کے لیے کسی قابل وکیل سے بات کریں۔',
+  ],
+  'footer.made': ['A public legal awareness project for Pakistan.', 'Pakistan ke liye awami qanooni aagahi ka project.', 'پاکستان کے لیے عوامی قانونی آگاہی کا منصوبہ۔'],
+  'footer.admin': ['Admin', 'Admin', 'ایڈمن'],
+  'notFound.title': ['Page not found', 'Safha nahi mila', 'صفحہ نہیں ملا'],
+  'notFound.text': ['The page you are looking for does not exist.', 'Jo safha aap dhoond rahe hain wo mojood nahi.', 'جو صفحہ آپ ڈھونڈ رہے ہیں وہ موجود نہیں۔'],
+  'notFound.home': ['Go to home', 'Home par jayen', 'ہوم پر جائیں'],
+};
+
+const IDX = { en: 0, roman: 1, ur: 2 };
+
+export function translate(lang, key, vars) {
+  const row = S[key];
+  let s = row ? row[IDX[lang] ?? 0] || row[0] : key;
+  if (vars) for (const [k, v] of Object.entries(vars)) s = s.replaceAll(`{${k}}`, v);
+  return s;
+}

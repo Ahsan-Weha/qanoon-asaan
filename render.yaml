@@ -1,0 +1,32 @@
+# Render Blueprint for the Qanoon Asaan API.
+# Secrets (MONGODB_URI, ADMIN_PASSWORD) are entered in the Render dashboard, not committed.
+services:
+  - type: web
+    name: qanoon-asaan-api
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 8h
+      - key: CLIENT_ORIGIN
+        sync: false # e.g. https://qanoon-asaan.vercel.app
+      - key: SITE_URL
+        sync: false # public frontend address, used in sitemap.xml
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: ADMIN_NAME
+        value: Admin
